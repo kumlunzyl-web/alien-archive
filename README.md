@@ -21,3 +21,4 @@
 - `styles.css`：页面样式
 - `script.js`：搜索、筛选和档案数据
 - `assets/alien-archive-hero.png`：首页主视觉图片
+https://kumlunzyl-web.github.io/alien-archive/
