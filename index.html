@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>外星人档案馆</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <img src="assets/alien-archive-hero.png" alt="科幻外星人档案馆主视觉" />
+      <div class="heroShade"></div>
+      <nav class="topbar" aria-label="主导航">
+        <a href="#catalog">档案</a>
+        <a href="#sources">来源</a>
+        <a href="#method">说明</a>
+      </nav>
+      <section class="heroText">
+        <p class="kicker">Alien Field Archive</p>
+        <h1>外星人档案馆</h1>
+        <p>
+          收集传说、科幻作品和流行文化里的外星生命设定：它们长什么样、据说来自哪里，以及这些说法最早或最常见的来源。
+        </p>
+      </section>
+    </header>
+
+    <main>
+      <section class="intro" id="method">
+        <div>
+          <p class="sectionEyebrow">阅读方式</p>
+          <h2>不是证据库，而是怪奇设定图鉴</h2>
+        </div>
+        <p>
+          这里把每条档案标成“民间传说”“接触者/阴谋论传说”或“科幻作品”。“来自哪个星球”指的是故事设定或传说说法，不代表科学事实。
+        </p>
+      </section>
+
+      <section class="controls" aria-label="筛选外星人档案">
+        <label class="searchBox">
+          <span>搜索档案</span>
+          <input id="searchInput" type="search" placeholder="输入名称、星球、来源..." />
+        </label>
+        <div class="filterBar" role="group" aria-label="类型筛选">
+          <button class="filter active" data-filter="all">全部</button>
+          <button class="filter" data-filter="folklore">民间传说</button>
+          <button class="filter" data-filter="contactee">接触者传说</button>
+          <button class="filter" data-filter="fiction">科幻作品</button>
+        </div>
+      </section>
+
+      <section class="catalog" id="catalog" aria-live="polite"></section>
+
+      <section class="sourcePanel" id="sources">
+        <div>
+          <p class="sectionEyebrow">Sources</p>
+          <h2>资料来源</h2>
+        </div>
+        <ul id="sourceList"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>本站内容用于兴趣整理和网页练习。科学上目前没有被确认的外星智慧生命公开证据。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
